@@ -1,6 +1,6 @@
 # National Archives Python Group 
 
-## Introduction to Programming with Python
+### Introduction to Programming with Python
 This 8-week course aimed at beginners will run again later in the year (probably September).
 
 ## Current Projects
