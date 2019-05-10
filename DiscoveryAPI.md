@@ -1,19 +1,19 @@
 # Discovery API - Python Edition
 
-## Use Cases
+## Use Cases / Examples
 
 
-Must Do
+### Must Do
 * 
 
-Should Do
+### Should Do
 * 
 
-Could Do
+### Could Do
 * 
 
-Won't Do
-* 
+### Won't Do
+*
 
 
 ## Classes
