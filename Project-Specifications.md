@@ -1,2 +1,2 @@
-[[DiscoveryAPI Specification]]
+* [[DiscoveryAPI Specification|DiscoveryAPI]]
 
